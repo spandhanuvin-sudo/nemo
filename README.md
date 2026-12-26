@@ -126,6 +126,7 @@ No, see above
 
 **How the matching works?**
 TODO write this later
+TypeScript
 
 ## Contributing
 
@@ -133,9 +134,12 @@ All code should be in TypeScript. Before sending a pull request please make sure
 
 ## Screenshots
 
-![home page](docs/images/home-final-FINAL(2).png)
+
 
 ## Credits
-
+[Nemo screenshot 1](Spandhan.nemo.png)
+[Nemo screenshot 2](<Spandhan.nemo (2)-1.png>)
+[Nemo screenshot 3](<Spandhan.nemo (3).png>)
 ```
 Made by the Nemo team in 2019. Thanks to all the sellers and buyers.
+\
